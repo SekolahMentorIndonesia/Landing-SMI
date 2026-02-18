@@ -52,7 +52,7 @@ const Navbar = () => {
             <a href="https://smi.multipriority.com/#about-smi" className="text-sm font-medium text-gray-600 hover:text-secondary transition-colors">Tentang Kami</a>
             <a href="https://smi.multipriority.com/#testimoni" className="text-sm font-medium text-gray-600 hover:text-secondary transition-colors">Testimoni</a>
             <a 
-              href="https://wa.me/6281915020498"
+              href="https://wa.me/6287744556696"
               target="_blank"
               rel="noopener noreferrer" 
               className="px-5 py-2.5 bg-primary text-white text-sm font-semibold rounded-full hover:bg-slate-800 transition-all shadow-lg shadow-blue-900/20"
@@ -76,7 +76,7 @@ const Navbar = () => {
             <a href="https://smi.multipriority.com/" className="text-base font-medium text-gray-700" onClick={() => setMobileMenuOpen(false)}>Program</a>
             <a href="https://smi.multipriority.com/#about-smi" className="text-base font-medium text-gray-700" onClick={() => setMobileMenuOpen(false)}>Tentang Kami</a>
             <a href="https://smi.multipriority.com/#testimoni" className="text-base font-medium text-gray-700" onClick={() => setMobileMenuOpen(false)}>Testimoni</a>
-            <a href="https://wa.me/6281915020498" target="_blank" rel="noopener noreferrer" className="text-base font-medium text-secondary" onClick={() => setMobileMenuOpen(false)}>Hubungi Kami</a>
+            <a href="https://wa.me/6287744556696" target="_blank" rel="noopener noreferrer" className="text-base font-medium text-secondary" onClick={() => setMobileMenuOpen(false)}>Hubungi Kami</a>
           </div>
         )}
       </nav>
@@ -120,7 +120,7 @@ const Hero = () => (
           <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
         </a>
         <a 
-          href="https://wa.me/6281915020498" 
+          href="https://wa.me/6287744556696" 
           target="_blank" 
           rel="noopener noreferrer"
           className="px-8 py-4 bg-white text-slate-700 font-semibold rounded-full border border-gray-200 hover:bg-gray-50 hover:border-gray-300 transition-all flex items-center justify-center shadow-sm hover:shadow-md"
@@ -194,7 +194,7 @@ const ProductCard = ({ title, desc, benefits, cta, isHighlight, price, originalP
         {cta}
       </button>
       {isHighlight && (
-        <a href="https://wa.me/6281915020498" className="mt-3 block text-center text-xs text-gray-400 hover:text-gray-600 font-medium transition-colors">
+        <a href="https://wa.me/6287744556696" className="mt-3 block text-center text-xs text-gray-400 hover:text-gray-600 font-medium transition-colors">
           Butuh info lebih lanjut? Konsultasi Dulu
         </a>
       )}
@@ -301,7 +301,7 @@ const DecisionHelper = () => (
         </div>
         <div className="shrink-0 relative z-10 flex flex-col items-center gap-4">
           <a 
-            href="https://wa.me/6281234567890" 
+            href="https://wa.me/6287744556696" 
             className="px-8 py-4 bg-white text-slate-900 font-bold rounded-xl hover:bg-gray-100 transition-all transform hover:scale-105 inline-flex items-center gap-2 shadow-lg"
           >
             Konsultasi Gratis <ArrowRight size={20} className="text-secondary" />
@@ -384,11 +384,11 @@ const Footer = () => (
         <ul className="space-y-4 text-sm">
           <li className="flex items-center gap-3">
             <MessageCircle size={18} className="text-slate-500" />
-            <a href="https://wa.me/6281915020498" className="hover:text-white transition-colors font-medium">+62 819-1502-0498</a>
+            <a href="https://wa.me/6287744556696" className="hover:text-white transition-colors font-medium">+62 877-4455-6696</a>
           </li>
           <li className="flex items-center gap-3">
             <Phone size={18} className="text-slate-500" />
-            <a href="tel:+6281915020498" className="hover:text-white transition-colors font-medium">+62 819-1502-0498</a>
+            <a href="tel:+6287744556696" className="hover:text-white transition-colors font-medium">+62 877-4455-6696</a>
           </li>
           <li className="flex items-start gap-3">
             <span className="text-slate-500">Email:</span>
@@ -459,7 +459,7 @@ const PromoPopup = ({ isOpen, onClose }) => {
 
           <div className="flex flex-col gap-3">
             <a 
-              href="https://wa.me/6281915020498?text=Halo%20SMI,%20saya%20tertarik%20dengan%20promo%20coaching" 
+              href="https://wa.me/6287744556696?text=Halo%20SMI,%20saya%20tertarik%20dengan%20promo%20coaching" 
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-4 px-6 bg-blue-600 text-white font-bold rounded-xl text-center hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/20 flex items-center justify-center gap-2"
@@ -527,7 +527,7 @@ function App() {
                             `*Catatan:* ${formData.notes || '-'}\n\n` +
                             `Mohon dicek kembali. Berikut saya lampirkan FOTO BUKTI PEMBAYARAN. Terima kasih.`;
     
-    const whatsappUrl = `https://wa.me/6281915020498?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappUrl = `https://wa.me/6287744556696?text=${encodeURIComponent(whatsappMessage)}`;
     window.open(whatsappUrl, '_blank');
     closePaymentModal();
   };
